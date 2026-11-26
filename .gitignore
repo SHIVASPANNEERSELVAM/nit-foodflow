@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+*.backup
+*.log
+backend/invoices/*.pdf
+node_modules/
+dist/
+.pytest_cache/
